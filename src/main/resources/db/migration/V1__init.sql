@@ -1,0 +1,1 @@
+-- TinyBite initial schema — tables added in subsequent migrations
